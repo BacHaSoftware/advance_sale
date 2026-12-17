@@ -1,8 +1,7 @@
 # -*- coding: utf-8 -*-
 
-from odoo import fields, api, models, _
-from odoo.tools import date_utils
-import datetime
+from odoo import api, fields, models
+from odoo.tools.date_utils import add
 
 
 class SaleOrderLine(models.Model):
@@ -26,12 +25,7 @@ class SaleOrder(models.Model):
 
     def _get_default_date(self):
         today = fields.Date.today()
-        if today.day < 5:
-            month = fields.Date.today().month
-            month = month - 1 if month != 1 else 12
-            return today.replace(month=month, day=15)
-        else:
-            return fields.Date.today()
+        return add(today, months=-1).replace(day=15) if today.day < 5 else today
 
     eom_accumulation = fields.Date(
         string="EOM accumulation",

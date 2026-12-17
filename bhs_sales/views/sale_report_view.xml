@@ -83,7 +83,7 @@
                 <filter string="Sales Orders" name="Sales" domain="[('state','not in',('draft', 'cancel', 'sent'))]"/>
                 <separator/>
                 <filter name="filter_eom_accumulation" date="eom_accumulation" default_period="month"/>
-                <filter name="filter_eom_accumulation_year" string="EOM accumulation: Year to date" domain="[('eom_accumulation', '&gt;=', (datetime.datetime(datetime.datetime.now().year, 1, 1)).strftime('%Y-%m-%d %H:%M:%S'))]"/>
+                <filter name="filter_eom_accumulation_year" string="EOM accumulation: Year to date" domain="[('eom_accumulation', '&gt;=', context_today().strftime('%Y-01-01'))]"/>
 
                 <separator/>
                 <field name="user_id"/>

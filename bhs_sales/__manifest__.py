@@ -6,7 +6,7 @@
     'author': 'Bac Ha Software',
     'website': 'https://bachasoftware.com',
     'maintainer': 'Bac Ha Software',
-    'version': '19.0.1.0',
+    'version': '20.0.1.0.0',
     'category': 'Sales',
     'sequence': 75,
     'summary': 'Manage your BHS sale',
