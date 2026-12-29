@@ -54,7 +54,7 @@
 
 <div align="left">
     <a href="https://github.com/BacHaSoftware/advance_sale">
-        <img src="/bhs_sales/static/description/imgs/screen/total.png" alt="Setting">
+        <img src="/bhs_sales/static/description/imgs/screen/crop_1.png" alt="Setting">
     </a>
 </div>
 
@@ -62,7 +62,7 @@
 
 <div align="left">
     <a href="https://github.com/BacHaSoftware/advance_sale">
-        <img src="/bhs_sales/static/description/imgs/screen/uom.png" alt="Setting">
+        <img src="/bhs_sales/static/description/imgs/screen/crop_3.png" alt="Setting">
     </a>
 </div>
 
@@ -70,7 +70,7 @@
 
 <div align="left">
     <a href="https://github.com/BacHaSoftware/advance_sale">
-        <img src="/bhs_sales/static/description/imgs/screen/order_line.png" alt="Setting">
+        <img src="/bhs_sales/static/description/imgs/screen/crop_2.png" alt="Setting">
     </a>
 </div>
 
@@ -78,7 +78,7 @@
 
 <div align="left">
     <a href="https://github.com/BacHaSoftware/advance_sale">
-        <img src="/bhs_sales/static/description/imgs/screen/report.png" alt="Setting">
+        <img src="/bhs_sales/static/description/imgs/screen/crop_4.png" alt="Setting">
     </a>
 </div>
 
